@@ -1,0 +1,11 @@
+{
+  "domain": "ns1_temperature",
+  "name": "NS1 Temperature Sensor",
+  "codeowners": ["@kesnalawrence"],
+  "config_flow": true,
+  "documentation": "https://github.com/kesnalawrence/ns1_temperature",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/kesnalawrence/ns1_temperature/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
