@@ -1,6 +1,6 @@
 {
   "name": "NS1 Temperature Sensor",
-  "filename": "ns1_temperature",
+  "content_in_root": false,
   "render_readme": true,
   "homeassistant": "2023.1.0"
 }
